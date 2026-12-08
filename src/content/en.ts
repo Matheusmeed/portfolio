@@ -159,13 +159,13 @@ export const en: Dictionary = {
       period: "Dec 2023 – Present",
       org: "Elephant Skin",
       detail: "Frontend Engineer · Miami, FL (remote)",
-      text: "Leading frontend development for real estate platforms, including BEES, used by 11 clients: interactive presentations with masterplans and 360° spins, and the proposal and lead tools brokers use to sell.",
+      text: "Technical lead for frontend on real estate platforms, including BEES, used by 11 clients: interactive presentations with masterplans and 360° spins, and the proposal and lead tools brokers use to sell.",
     },
     {
       period: "Oct 2021 – Nov 2023",
       org: "Luby",
       detail: "Frontend Developer · São Paulo (remote)",
-      text: "Built React and Next.js apps for multiple client platforms, reduced load times by up to 35%, cut delays in internal processes by up to 30%, and mentored junior developers.",
+      text: "Built React and Next.js apps for multiple client platforms: an employee hiring flow with multi-step follow-up forms that cut process delays by up to 30%, and performance work (code splitting, lazy loading, image optimization, request caching) that reduced load times by up to 35%. Mentored junior developers.",
     },
     {
       period: "2020 – 2023",
@@ -183,7 +183,7 @@ export const en: Dictionary = {
     { name: "Workflow", items: ["REST APIs", "Jest", "Git & GitHub", "Claude Code", "Cursor"] },
   ],
   about: [
-    "I’m a frontend engineer from Guarujá, Brazil, with 5+ years building for the web and a degree in Computer Science. At Elephant Skin, I build the interactive presentations and sales tools behind BEES, a real estate platform. Before that, I spent two years at Luby shipping React and Next.js apps for different clients and mentoring junior developers.",
+    "I’m a frontend engineer from Guarujá, Brazil, with 5+ years building for the web and a degree in Computer Science. At Elephant Skin, I lead frontend development for BEES, a real estate platform: the interactive presentations buyers explore and the sales tools brokers use every day. Before that, I spent two years at Luby shipping React and Next.js apps for different clients, from an employee hiring flow to performance work that cut load times by up to 35%, and mentoring junior developers.",
     "I enjoy making heavy, complex interfaces feel simple, like a 360° spin that responds the moment you touch it. I work closely with designers, backend developers and product managers, and I incorporate AI tools like Claude Code into my workflow to improve speed and productivity.",
   ],
   contact: {

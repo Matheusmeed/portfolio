@@ -159,13 +159,13 @@ export const pt: Dictionary = {
       period: "dez 2023 – atual",
       org: "Elephant Skin",
       detail: "Frontend Engineer · Miami, FL (remoto)",
-      text: "Lidero o desenvolvimento frontend de plataformas imobiliárias, entre elas o BEES, usado por 11 clientes: apresentações interativas com masterplans e giros 360°, e as ferramentas de proposta e de leads que os corretores usam para vender.",
+      text: "Lidero tecnicamente o frontend de plataformas imobiliárias, entre elas o BEES, usado por 11 clientes: apresentações interativas com masterplans e giros 360°, e as ferramentas de proposta e de leads que os corretores usam para vender.",
     },
     {
       period: "out 2021 – nov 2023",
       org: "Luby",
       detail: "Frontend Developer · São Paulo (remoto)",
-      text: "Desenvolvi aplicações em React e Next.js para plataformas de vários clientes, reduzi o tempo de carregamento em até 35% e os atrasos em processos internos em até 30%, e orientei desenvolvedores júnior.",
+      text: "Desenvolvi aplicações em React e Next.js para plataformas de vários clientes: um fluxo de contratação de funcionários, com formulários de follow-up em etapas, que reduziu em até 30% os atrasos no processo, e otimizações de performance (code splitting, lazy loading, imagens e cache de requisições) que reduziram o tempo de carregamento em até 35%. Orientei desenvolvedores júnior.",
     },
     {
       period: "2020 – 2023",
@@ -186,7 +186,7 @@ export const pt: Dictionary = {
     { name: "Fluxo de trabalho", items: ["APIs REST", "Jest", "Git e GitHub", "Claude Code", "Cursor"] },
   ],
   about: [
-    "Sou desenvolvedor frontend em Guarujá (SP), com mais de 5 anos desenvolvendo para a web e formação em Ciência da Computação. Na Elephant Skin, construo as apresentações interativas e as ferramentas de venda do BEES, uma plataforma do mercado imobiliário. Antes, passei dois anos na Luby entregando aplicações em React e Next.js para diferentes clientes e orientando desenvolvedores júnior.",
+    "Sou desenvolvedor frontend em Guarujá (SP), com mais de 5 anos desenvolvendo para a web e formação em Ciência da Computação. Na Elephant Skin, lidero o frontend do BEES, uma plataforma do mercado imobiliário: as apresentações interativas que o comprador explora e as ferramentas de venda que o corretor usa no dia a dia. Antes, passei dois anos na Luby entregando aplicações em React e Next.js para diferentes clientes, de um fluxo de contratação de funcionários a otimizações que reduziram o tempo de carregamento em até 35%, e orientando desenvolvedores júnior.",
     "Gosto de fazer interfaces pesadas e complexas parecerem simples, como um giro 360° que responde no instante em que você toca nele. Trabalho lado a lado com designers, desenvolvedores backend e product managers, e incorporo ferramentas de IA, como o Claude Code, ao meu fluxo de trabalho para ganhar velocidade e produtividade.",
   ],
   contact: {
