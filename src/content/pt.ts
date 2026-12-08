@@ -4,7 +4,7 @@ export const pt: Dictionary = {
   meta: {
     title: "Matheus Medeiros — Frontend Engineer",
     description:
-      "Desenvolvedor frontend que cria produtos rápidos e imersivos com React, Next.js e TypeScript.",
+      "Desenvolvedor frontend que cria sites e aplicações web rápidos e imersivos com React, Next.js e TypeScript.",
   },
   a11y: {
     skip: "Pular para o conteúdo",
@@ -22,8 +22,8 @@ export const pt: Dictionary = {
   },
   hero: {
     eyebrow: "Matheus Medeiros · Frontend Engineer",
-    title: "Do primeiro clique ao negócio fechado.",
-    lead: "Desenvolvo produtos rápidos e imersivos com React, Next.js e TypeScript. Projetos recentes: um condomínio de 764 casas em 360°, sem espera, e propostas que mostram ao corretor o que o comprador viu.",
+    title: "Do primeiro clique até a venda.",
+    lead: "Desenvolvo sites e aplicações web rápidos e imersivos com React, Next.js e TypeScript. Projetos recentes: um condomínio de 764 casas em 360°, sem espera, e propostas que mostram ao corretor o que o comprador viu.",
     primary: "Ver meu trabalho",
     secondary: "Baixar currículo",
     availability: "Disponível para vagas remotas · Brasil (UTC-3)",
@@ -66,8 +66,11 @@ export const pt: Dictionary = {
         { label: "Foco", value: "Performance · SVG · Web Workers" },
       ],
       media: {
-        type: "placeholder",
-        label: "[Gravação de tela: masterplan → giro → comparação]",
+        type: "image",
+        src: "/work/360-homes.jpg",
+        alt: "Masterplan interativo no BEES: um condomínio residencial com cada etapa e o número de unidades",
+        width: 1920,
+        height: 1200,
       },
       challenge: [
         "Um único giro pesa entre 55 e 60 MB, mesmo em WebP, o que soma mais de 40 GB de imagens no condomínio inteiro. Comparar duas casas significa carregar dois giros ao mesmo tempo.",
@@ -100,28 +103,31 @@ export const pt: Dictionary = {
       slug: "proposals",
       number: "02",
       client: "Elephant Skin · BEES",
-      title: "Propostas que dão retorno",
+      title: "Propostas que contam o que o comprador viu",
       summary:
         "O corretor monta a proposta dentro da apresentação, o comprador abre sem precisar de login, e cada visita vira um histórico fácil de ler para o corretor.",
       stats: [
         { value: "11", label: "clientes na plataforma BEES" },
         { value: "2 GB", label: "de anexos por proposta" },
       ],
-      tags: ["Produto", "Rastreamento", "Contratos de API"],
+      tags: ["Plataforma", "Rastreamento", "Contratos de API"],
       intro:
-        "O BEES é a plataforma da Elephant Skin para incorporadoras, usada por 11 clientes. O comprador explora cada empreendimento numa apresentação interativa (masterplan, giros 360°, plantas, galerias), no site da incorporadora e nas telas touch do stand de vendas, enquanto os corretores gerenciam leads e vendas num CRM à parte.",
+        "O BEES é a plataforma da Elephant Skin para incorporadoras, utilizada por 11 clientes. O comprador explora cada empreendimento numa apresentação interativa (masterplan, giros 360°, plantas, galerias), no site da incorporadora e nas telas touch do stand de vendas, enquanto os corretores gerenciam leads e vendas num CRM à parte.",
       facts: [
         { label: "Cargo", value: "Frontend Engineer" },
         { label: "Empresa", value: "Elephant Skin" },
         { label: "Plataforma", value: "BEES" },
-        { label: "Foco", value: "Produto · Rastreamento · Contratos de API" },
+        { label: "Foco", value: "Plataforma · Rastreamento · Contratos de API" },
       ],
       media: {
-        type: "placeholder",
-        label: "[Prints: montagem da proposta → visão do comprador → histórico de atividade]",
+        type: "image",
+        src: "/work/proposals.png",
+        alt: "Proposta no BEES vista pelo comprador: plano de pagamento, contato do corretor e o tour virtual da unidade",
+        width: 2560,
+        height: 1440,
       },
       challenge: [
-        "A venda começa na apresentação, mas a decisão acontece depois, longe do corretor. A proposta precisava virar parte do produto: o corretor monta dentro da apresentação, o comprador abre na mesma experiência, e a proposta devolve ao corretor o que o comprador realmente viu.",
+        "A venda começa na apresentação, mas a decisão acontece depois, longe do corretor. A proposta precisava fazer parte da plataforma: o corretor monta dentro da apresentação, o comprador abre na mesma experiência, e a proposta devolve ao corretor o que o comprador realmente viu.",
         "Não dava para pedir login ao comprador, e o rastreamento não podia atrapalhar a experiência.",
       ],
       steps: [
@@ -135,7 +141,7 @@ export const pt: Dictionary = {
         },
         {
           title: "Rastreamento que nunca atrapalha",
-          body: "Um único listener de clique na raiz da proposta descreve o que foi clicado, do `data-track` e do `aria-label` até o nome do arquivo da imagem, então botões novos são rastreados sem código extra. Cliques duplos viram um só, recarregar a página em menos de 30 minutos não conta como nova abertura e os eventos saem em ordem, por uma fila. Falhas são engolidas: perder um evento é melhor do que uma proposta que não abre.",
+          body: "Um único listener de clique na raiz da proposta descreve o que foi clicado, do `data-track` e do `aria-label` até o nome do arquivo da imagem, então botões novos são rastreados sem código extra. Cliques duplos viram um só, recarregar a página em menos de 30 minutos não conta como nova abertura e os eventos saem em ordem, por uma fila. Erros são ignorados em silêncio: perder um evento é melhor do que uma proposta que não abre.",
         },
         {
           title: "Um histórico que o corretor consegue ler",
@@ -153,13 +159,75 @@ export const pt: Dictionary = {
         ],
       },
     },
+    {
+      slug: "360-units",
+      number: "03",
+      client: "Elephant Skin · BEES",
+      title: "Cada unidade clicável no 360°",
+      summary:
+        "Uma visão 360° do empreendimento em que cada apartamento é uma forma clicável, colorida pela disponibilidade, da fachada até a planta. O comprador também pode comparar unidades diferentes lado a lado: preço, plantas e tour virtual.",
+      stats: [
+        { value: "10", label: "empreendimentos já utilizam" },
+        { value: "1 a cada 4", label: "frames carregados antes do primeiro giro" },
+      ],
+      tags: ["SVG", "Web Workers", "Interação"],
+      intro:
+        "Uma visão 360° do empreendimento em que cada apartamento é uma forma clicável, colorida pela disponibilidade e filtrada por preço, área e quartos, da fachada até a planta. O comprador também pode comparar unidades diferentes lado a lado: preço, plantas e tour virtual. Ela roda em 10 empreendimentos da plataforma BEES.",
+      facts: [
+        { label: "Cargo", value: "Frontend Engineer" },
+        { label: "Empresa", value: "Elephant Skin" },
+        { label: "Plataforma", value: "BEES" },
+        { label: "Foco", value: "SVG · Web Workers · Interação" },
+      ],
+      media: {
+        type: "video",
+        src: "/work/360-units.mp4",
+        poster: "/work/360-units.jpg",
+        label: "Visão 360° no BEES: unidades coloridas pela disponibilidade, filtros e a planta de uma unidade",
+      },
+      challenge: [
+        "O comprador vê o prédio como um único render fotorrealista, mas compra uma unidade. Cada apartamento precisava ser identificável em qualquer ângulo do giro.",
+        "O giro tinha que começar antes de todos os frames chegarem, e a visão precisava ir mais fundo, em torres, quadras de lotes e panoramas, sem virar um labirinto.",
+      ],
+      steps: [
+        {
+          title: "Unidades clicáveis sobre o render",
+          body: "Cada frame tem uma máscara em que cada unidade tem uma cor própria. Um Web Worker converte a máscara em caminhos SVG, então o navegador cuida do hover e do clique de forma nativa e a main thread fica livre.",
+        },
+        {
+          title: "Disponibilidade e filtros",
+          body: "As unidades ganham a cor do seu status (disponível, reservada, vendida, não lançada), e os filtros de disponibilidade, preço, área, quartos e banheiros esmaecem as unidades que não se encaixam. O mesmo painel de filtros serve o 360 e o masterplan.",
+        },
+        {
+          title: "Um giro que começa na hora",
+          body: "Os frames carregam em etapas, um a cada 4 primeiro e depois os intervalos, a partir do ângulo de abertura. O comprador já gira com um quarto dos frames, e o resto vai completando.",
+        },
+        {
+          title: "Giros aninhados",
+          body: "Da visão principal, o comprador abre giros internos, como elevações e quadras de lotes, e spotlights com panoramas 360° e 180°, tudo configurado pelo cliente no admin.",
+        },
+        {
+          title: "Links que caem na unidade",
+          body: "O link da proposta abre o giro, a quadra e o frame certos. Para escolher o ângulo, ele testa uma amostra dos frames e fica com aquele em que a unidade aparece mais.",
+        },
+        {
+          title: "Comparação lado a lado",
+          body: "O comprador escolhe unidades diferentes e compara lado a lado: preço, plantas e tour virtual. Cada uma fica numa vaga fixa, então nunca muda de coluna quando a outra sai.",
+        },
+      ],
+      results: {
+        metrics: [{ prefix: "Utilizado em", value: "10", label: "empreendimentos do BEES" }],
+        summary:
+          "O comprador vai do prédio inteiro a um único apartamento com um clique, compara unidades diferentes lado a lado, vê de relance o que ainda está disponível e começa a girar antes de os últimos frames chegarem.",
+      },
+    },
   ],
   experience: [
     {
       period: "dez 2023 – atual",
       org: "Elephant Skin",
       detail: "Frontend Engineer · Miami, FL (remoto)",
-      text: "Lidero tecnicamente o frontend de plataformas imobiliárias, entre elas o BEES, usado por 11 clientes: apresentações interativas com masterplans e giros 360°, e as ferramentas de proposta e de leads que os corretores usam para vender.",
+      text: "Lidero tecnicamente o frontend de plataformas imobiliárias, entre elas o BEES, utilizado por 11 clientes: apresentações interativas com masterplans e giros 360°, e as ferramentas de proposta e de leads que os corretores utilizam para vender.",
     },
     {
       period: "out 2021 – nov 2023",
@@ -186,12 +254,12 @@ export const pt: Dictionary = {
     { name: "Fluxo de trabalho", items: ["APIs REST", "Jest", "Git e GitHub", "Claude Code", "Cursor"] },
   ],
   about: [
-    "Sou desenvolvedor frontend em Guarujá (SP), com mais de 5 anos desenvolvendo para a web e formação em Ciência da Computação. Na Elephant Skin, lidero o frontend do BEES, uma plataforma do mercado imobiliário: as apresentações interativas que o comprador explora e as ferramentas de venda que o corretor usa no dia a dia. Antes, passei dois anos na Luby entregando aplicações em React e Next.js para diferentes clientes, de um fluxo de contratação de funcionários a otimizações que reduziram o tempo de carregamento em até 35%, e orientando desenvolvedores júnior.",
+    "Sou desenvolvedor frontend em Guarujá (SP), com mais de 5 anos desenvolvendo para a web e formação em Ciência da Computação. Na Elephant Skin, lidero o frontend do BEES, uma plataforma do mercado imobiliário: as apresentações interativas que o comprador explora e as ferramentas de venda que o corretor utiliza no dia a dia. Antes, passei dois anos na Luby entregando aplicações em React e Next.js para diferentes clientes, de um fluxo de contratação de funcionários a otimizações que reduziram o tempo de carregamento em até 35%, e orientando desenvolvedores júnior.",
     "Gosto de fazer interfaces pesadas e complexas parecerem simples, como um giro 360° que responde no instante em que você toca nele. Trabalho lado a lado com designers, desenvolvedores backend e product managers, e incorporo ferramentas de IA, como o Claude Code, ao meu fluxo de trabalho para ganhar velocidade e produtividade.",
   ],
   contact: {
     label: "Contato",
-    text: "Estou aberto a vagas remotas de frontend, em tempo integral ou por contrato. Me mande um e-mail ou uma mensagem no LinkedIn.",
+    text: "Estou aberto a vagas remotas de frontend, CLT ou PJ, no fuso de Brasília (UTC‑3). Me mande um e-mail ou uma mensagem no LinkedIn.",
     location: "Guarujá, Brasil · UTC-3",
     resume: "Baixar currículo (PDF)",
   },
