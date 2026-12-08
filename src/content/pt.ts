@@ -100,68 +100,8 @@ export const pt: Dictionary = {
       },
     },
     {
-      slug: "proposals",
-      number: "02",
-      client: "Elephant Skin · BEES",
-      title: "Propostas que contam o que o comprador viu",
-      summary:
-        "O corretor monta a proposta dentro da apresentação, o comprador abre sem precisar de login, e cada visita vira um histórico fácil de ler para o corretor.",
-      stats: [
-        { value: "11", label: "clientes na plataforma BEES" },
-        { value: "2 GB", label: "de anexos por proposta" },
-      ],
-      tags: ["Plataforma", "Rastreamento", "Contratos de API"],
-      intro:
-        "O BEES é a plataforma da Elephant Skin para incorporadoras, utilizada por 11 clientes. O comprador explora cada empreendimento numa apresentação interativa (masterplan, giros 360°, plantas, galerias), no site da incorporadora e nas telas touch do stand de vendas, enquanto os corretores gerenciam leads e vendas num CRM à parte.",
-      facts: [
-        { label: "Cargo", value: "Frontend Engineer" },
-        { label: "Empresa", value: "Elephant Skin" },
-        { label: "Plataforma", value: "BEES" },
-        { label: "Foco", value: "Plataforma · Rastreamento · Contratos de API" },
-      ],
-      media: {
-        type: "image",
-        src: "/work/proposals.png",
-        alt: "Proposta no BEES vista pelo comprador: plano de pagamento, contato do corretor e o tour virtual da unidade",
-        width: 2560,
-        height: 1440,
-      },
-      challenge: [
-        "A venda começa na apresentação, mas a decisão acontece depois, longe do corretor. A proposta precisava fazer parte da plataforma: o corretor monta dentro da apresentação, o comprador abre na mesma experiência, e a proposta devolve ao corretor o que o comprador realmente viu.",
-        "Não dava para pedir login ao comprador, e o rastreamento não podia atrapalhar a experiência.",
-      ],
-      steps: [
-        {
-          title: "Montagem da proposta dentro da apresentação",
-          body: "A partir de qualquer apartamento ou lote, o corretor define o comprador, o preço, um plano de pagamento dividido em etapas com parcelas e descontos, a data de validade e até três abas com imagens, vídeos e PDFs (2 GB por proposta, com progresso de upload).",
-        },
-        {
-          title: "Um link que abre a experiência",
-          body: "O comprador chega direto na própria unidade: apartamentos abrem no giro 360°, e lotes, no masterplan. Links abertos na rota errada se redirecionam sozinhos, e propostas vencidas têm uma tela própria.",
-        },
-        {
-          title: "Rastreamento que nunca atrapalha",
-          body: "Um único listener de clique na raiz da proposta descreve o que foi clicado, do `data-track` e do `aria-label` até o nome do arquivo da imagem, então botões novos são rastreados sem código extra. Cliques duplos viram um só, recarregar a página em menos de 30 minutos não conta como nova abertura e os eventos saem em ordem, por uma fila. Erros são ignorados em silêncio: perder um evento é melhor do que uma proposta que não abre.",
-        },
-        {
-          title: "Um histórico que o corretor consegue ler",
-          body: "Os eventos brutos viram visitas, e cada visita é uma árvore de seção → álbum → imagem com contagem de repetições, além de sinais como “pediu para falar no WhatsApp” e as seções mais vistas. O mesmo parser roda na apresentação e no CRM, então os dois contam a mesma história. As edições têm um histórico próprio, agrupado por pessoa e resumido (“+3 arquivos · 1 aba nova · reordenado”).",
-        },
-        {
-          title: "Contratos à prova de falhas",
-          body: "Escrevi os contratos de API e fiz parte das mudanças no PHP. Uma edição que não menciona anexos nunca mexe neles, arquivos só são apagados por ID explícito e saem do storage antes das linhas do banco, então nada fica órfão.",
-        },
-      ],
-      results: {
-        highlights: [
-          "O corretor vê quando cada proposta foi aberta, quantas vezes e o que o comprador olhou, tanto na apresentação quanto no CRM.",
-          "Para o comprador, nada muda: sem login, sem espera e sem risco de a proposta não abrir.",
-        ],
-      },
-    },
-    {
       slug: "360-units",
-      number: "03",
+      number: "02",
       client: "Elephant Skin · BEES",
       title: "Cada unidade clicável no 360°",
       summary:
@@ -219,6 +159,66 @@ export const pt: Dictionary = {
         metrics: [{ prefix: "Utilizado em", value: "10", label: "empreendimentos do BEES" }],
         summary:
           "O comprador vai do prédio inteiro a um único apartamento com um clique, compara unidades diferentes lado a lado, vê de relance o que ainda está disponível e começa a girar antes de os últimos frames chegarem.",
+      },
+    },
+    {
+      slug: "proposals",
+      number: "03",
+      client: "Elephant Skin · BEES",
+      title: "Propostas que contam o que o comprador viu",
+      summary:
+        "O corretor monta a proposta dentro da apresentação, o comprador abre sem precisar de login, e cada visita vira um histórico fácil de ler para o corretor.",
+      stats: [
+        { value: "11", label: "clientes na plataforma BEES" },
+        { value: "2 GB", label: "de anexos por proposta" },
+      ],
+      tags: ["Plataforma", "Rastreamento", "Contratos de API"],
+      intro:
+        "O BEES é a plataforma da Elephant Skin para incorporadoras, utilizada por 11 clientes. O comprador explora cada empreendimento numa apresentação interativa (masterplan, giros 360°, plantas, galerias), no site da incorporadora e nas telas touch do stand de vendas, enquanto os corretores gerenciam leads e vendas num CRM à parte.",
+      facts: [
+        { label: "Cargo", value: "Frontend Engineer" },
+        { label: "Empresa", value: "Elephant Skin" },
+        { label: "Plataforma", value: "BEES" },
+        { label: "Foco", value: "Plataforma · Rastreamento · Contratos de API" },
+      ],
+      media: {
+        type: "image",
+        src: "/work/proposals.png",
+        alt: "Proposta no BEES vista pelo comprador: plano de pagamento, contato do corretor e o tour virtual da unidade",
+        width: 2560,
+        height: 1440,
+      },
+      challenge: [
+        "A venda começa na apresentação, mas a decisão acontece depois, longe do corretor. A proposta precisava fazer parte da plataforma: o corretor monta dentro da apresentação, o comprador abre na mesma experiência, e a proposta devolve ao corretor o que o comprador realmente viu.",
+        "Não dava para pedir login ao comprador, e o rastreamento não podia atrapalhar a experiência.",
+      ],
+      steps: [
+        {
+          title: "Montagem da proposta dentro da apresentação",
+          body: "A partir de qualquer apartamento ou lote, o corretor define o comprador, o preço, um plano de pagamento dividido em etapas com parcelas e descontos, a data de validade e até três abas com imagens, vídeos e PDFs (2 GB por proposta, com progresso de upload).",
+        },
+        {
+          title: "Um link que abre a experiência",
+          body: "O comprador chega direto na própria unidade: apartamentos abrem no giro 360°, e lotes, no masterplan. Links abertos na rota errada se redirecionam sozinhos, e propostas vencidas têm uma tela própria.",
+        },
+        {
+          title: "Rastreamento que nunca atrapalha",
+          body: "Um único listener de clique na raiz da proposta descreve o que foi clicado, do `data-track` e do `aria-label` até o nome do arquivo da imagem, então botões novos são rastreados sem código extra. Cliques duplos viram um só, recarregar a página em menos de 30 minutos não conta como nova abertura e os eventos saem em ordem, por uma fila. Erros são ignorados em silêncio: perder um evento é melhor do que uma proposta que não abre.",
+        },
+        {
+          title: "Um histórico que o corretor consegue ler",
+          body: "Os eventos brutos viram visitas, e cada visita é uma árvore de seção → álbum → imagem com contagem de repetições, além de sinais como “pediu para falar no WhatsApp” e as seções mais vistas. O mesmo parser roda na apresentação e no CRM, então os dois contam a mesma história. As edições têm um histórico próprio, agrupado por pessoa e resumido (“+3 arquivos · 1 aba nova · reordenado”).",
+        },
+        {
+          title: "Contratos à prova de falhas",
+          body: "Escrevi os contratos de API e fiz parte das mudanças no PHP. Uma edição que não menciona anexos nunca mexe neles, arquivos só são apagados por ID explícito e saem do storage antes das linhas do banco, então nada fica órfão.",
+        },
+      ],
+      results: {
+        highlights: [
+          "O corretor vê quando cada proposta foi aberta, quantas vezes e o que o comprador olhou, tanto na apresentação quanto no CRM.",
+          "Para o comprador, nada muda: sem login, sem espera e sem risco de a proposta não abrir.",
+        ],
       },
     },
   ],
