@@ -61,7 +61,8 @@ export default async function CaseStudyPage({ params }: Props) {
             <MediaFrame
               media={item.media}
               sizes="(min-width: 1200px) 1136px, 100vw"
-              className="aspect-video min-h-55 rounded-[20px] border border-edge"
+              natural
+              className="rounded-[20px] border border-edge"
             />
           </div>
         </section>

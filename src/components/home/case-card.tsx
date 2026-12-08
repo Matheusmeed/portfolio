@@ -15,6 +15,7 @@ export function CaseCard({ item, href, cta }: Props) {
       <MediaFrame
         media={item.media}
         sizes="(min-width: 1100px) 568px, 100vw"
+        fit="contain"
         className="min-h-[clamp(15rem,26vw,23.75rem)]"
       />
       <div className="flex flex-col gap-5.5 p-[clamp(1.5rem,2.8vw,2.5rem)]">

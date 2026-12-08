@@ -7,20 +7,50 @@ type Props = {
   /** Passed to next/image so the browser picks the right file size. */
   sizes: string;
   className?: string;
+  /** "cover" fills the frame and may crop; "contain" always shows the whole image. */
+  fit?: "cover" | "contain";
+  /** Sizes the frame to the image's own aspect ratio, so nothing is cropped. */
+  natural?: boolean;
 };
 
-export function MediaFrame({ media, sizes, className }: Props) {
+export function MediaFrame({ media, sizes, className, fit = "cover", natural = false }: Props) {
   if (media.type === "image") {
     return (
-      <div className={cx("relative overflow-hidden bg-sunken", className)}>
-        <Image src={media.src} alt={media.alt} fill sizes={sizes} className="object-cover" />
+      <div
+        className={cx("relative overflow-hidden bg-sunken", className)}
+        style={natural ? { aspectRatio: `${media.width} / ${media.height}` } : undefined}
+      >
+        <Image
+          src={media.src}
+          alt={media.alt}
+          fill
+          sizes={sizes}
+          quality={90}
+          className={fit === "contain" ? "object-contain p-[clamp(0.75rem,2vw,1.5rem)]" : "object-cover"}
+        />
       </div>
     );
   }
 
   if (media.type === "video") {
+    // In a card the poster stands in for the video, shown whole, like an image.
+    if (fit === "contain" && media.poster) {
+      return (
+        <div className={cx("relative overflow-hidden bg-sunken", className)}>
+          <Image
+            src={media.poster}
+            alt={media.label}
+            fill
+            sizes={sizes}
+            quality={90}
+            className="object-contain p-[clamp(0.75rem,2vw,1.5rem)]"
+          />
+        </div>
+      );
+    }
+
     return (
-      <div className={cx("relative overflow-hidden bg-sunken", className)}>
+      <div className={cx("relative overflow-hidden bg-sunken", natural && "aspect-video", className)}>
         <video
           src={media.src}
           poster={media.poster}
@@ -36,7 +66,13 @@ export function MediaFrame({ media, sizes, className }: Props) {
   }
 
   return (
-    <div className={cx("flex items-center justify-center bg-stripes p-8", className)}>
+    <div
+      className={cx(
+        "flex items-center justify-center bg-stripes p-8",
+        natural && "aspect-video",
+        className,
+      )}
+    >
       <p className="max-w-[24em] text-center font-mono text-[13px] leading-relaxed text-faint">
         {media.label}
       </p>

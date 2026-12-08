@@ -66,8 +66,11 @@ export const en: Dictionary = {
         { label: "Focus", value: "Performance · SVG · Web Workers" },
       ],
       media: {
-        type: "placeholder",
-        label: "[Screen recording: masterplan → spin → comparison]",
+        type: "image",
+        src: "/work/360-homes.jpg",
+        alt: "Interactive masterplan in BEES: a residential community with each phase and its number of units",
+        width: 1920,
+        height: 1200,
       },
       challenge: [
         "A single spin is 55–60 MB even in WebP, so the whole community adds up to over 40 GB of images. Comparing two homes means loading two spins at once.",
@@ -117,8 +120,11 @@ export const en: Dictionary = {
         { label: "Focus", value: "Product · Tracking · API contracts" },
       ],
       media: {
-        type: "placeholder",
-        label: "[Screenshots: proposal builder → buyer view → activity history]",
+        type: "image",
+        src: "/work/proposals.png",
+        alt: "Buyer view of a proposal in BEES: payment plan, broker contact and the unit's virtual tour",
+        width: 2560,
+        height: 1440,
       },
       challenge: [
         "A sale starts in the presentation, but the decision happens later, away from the broker. The proposal had to become part of the product: the broker builds it inside the presentation, the buyer opens it in the same experience, and it reports back what the buyer actually looked at.",
@@ -151,6 +157,68 @@ export const en: Dictionary = {
           "Brokers see when each proposal was opened, how many times, and what the buyer looked at, in both the presentation and the CRM.",
           "For the buyer, nothing changes: no login, no wait and no new way for the proposal to fail.",
         ],
+      },
+    },
+    {
+      slug: "360-units",
+      number: "03",
+      client: "Elephant Skin · BEES",
+      title: "Every unit, clickable in 360°",
+      summary:
+        "A 360° view of the development where every apartment is its own clickable shape, colored by availability, from the façade down to the floor plan. Buyers can also compare different units side by side: price, floor plans and virtual tour.",
+      stats: [
+        { value: "10", label: "developments using it" },
+        { value: "1 in 4", label: "frames loaded before the first spin" },
+      ],
+      tags: ["SVG", "Web Workers", "Interaction"],
+      intro:
+        "A 360° view of the development where every apartment is its own clickable shape, colored by availability and filtered by price, size and bedrooms, from the façade down to the floor plan. Buyers can also compare different units side by side: price, floor plans and virtual tour. It runs on 10 developments on the BEES platform.",
+      facts: [
+        { label: "Role", value: "Frontend Engineer" },
+        { label: "Company", value: "Elephant Skin" },
+        { label: "Platform", value: "BEES" },
+        { label: "Focus", value: "SVG · Web Workers · Interaction" },
+      ],
+      media: {
+        type: "video",
+        src: "/work/360-units.mp4",
+        poster: "/work/360-units.jpg",
+        label: "360° view in BEES: units colored by availability, filters, and a unit’s floor plan",
+      },
+      challenge: [
+        "Buyers see the building as one photorealistic render, but they buy a single unit. Every apartment had to be identifiable from any angle of the spin.",
+        "The spin had to start before all its frames arrived, and the view had to go deeper, into towers, clusters of lots and panoramas, without turning into a maze.",
+      ],
+      steps: [
+        {
+          title: "Clickable units on a render",
+          body: "Each frame has a mask in which every unit has its own color. A Web Worker parses the mask into SVG paths, so the browser handles hover and click natively and the main thread stays free.",
+        },
+        {
+          title: "Availability and filters",
+          body: "Units take the color of their status (available, reserved, sold, not released), and filters for availability, price, size, bedrooms and bathrooms dim everything that doesn’t match. The same filter panel serves the 360 and the masterplan.",
+        },
+        {
+          title: "A spin that starts right away",
+          body: "Frames load in passes, every 4th frame first and then the gaps, starting from the opening angle. Buyers can spin after a quarter of the frames, and the rest fill in.",
+        },
+        {
+          title: "Nested spins",
+          body: "From the main view, buyers open child spins, such as elevations and clusters of lots, and spotlights with 360° and 180° panoramas, all set up by the client in the admin.",
+        },
+        {
+          title: "Links that land on the unit",
+          body: "A proposal link opens the right spin, cluster and frame. To pick the angle, it samples the frames and chooses the one where the unit is most visible.",
+        },
+        {
+          title: "Side-by-side comparison",
+          body: "Buyers pick different units and compare them side by side: price, floor plans and virtual tour. Each one keeps a fixed slot, so a unit never jumps columns when the other is removed.",
+        },
+      ],
+      results: {
+        metrics: [{ prefix: "Used by", value: "10", label: "developments on BEES" }],
+        summary:
+          "Buyers go from the whole building to a single apartment in one click, compare different units side by side, see what is still available at a glance, and start spinning before the last frames arrive.",
       },
     },
   ],

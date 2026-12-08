@@ -66,6 +66,8 @@ media: {
   type: "image",
   src: "/work/proposals.png",
   alt: "Proposal builder, buyer view and activity history",
+  width: 2560,
+  height: 1440,
 },
 ```
 

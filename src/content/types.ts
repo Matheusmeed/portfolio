@@ -1,6 +1,7 @@
 export type Media =
   | { type: "placeholder"; label: string }
-  | { type: "image"; src: string; alt: string }
+  /** width and height are the file's pixel size, used to keep its aspect ratio. */
+  | { type: "image"; src: string; alt: string; width: number; height: number }
   | { type: "video"; src: string; poster?: string; label: string };
 
 export type Stat = { value: string; label: string };
