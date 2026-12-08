@@ -33,12 +33,12 @@ export default async function HomePage() {
     <>
       <SiteHeader locale={locale} dict={dict} path="/" isHome />
       <main id="main">
-        <Hero dict={dict} />
+        <Hero locale={locale} dict={dict} />
         <Work locale={locale} dict={dict} />
         <Experience dict={dict} />
         <Skills dict={dict} />
         <About dict={dict} />
-        <Contact dict={dict} />
+        <Contact locale={locale} dict={dict} />
       </main>
       <SiteFooter dict={dict} />
       <PersonJsonLd />

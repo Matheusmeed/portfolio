@@ -1,9 +1,10 @@
 import type { Dictionary } from "@/content";
+import type { Locale } from "@/lib/i18n";
 import { site } from "@/lib/site";
 import { primaryButton, secondaryButton, textLink } from "@/lib/styles";
 import { SpinDemo } from "../spin-demo";
 
-export function Hero({ dict }: { dict: Dictionary }) {
+export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const { hero } = dict;
 
   return (
@@ -19,7 +20,7 @@ export function Hero({ dict }: { dict: Dictionary }) {
             <a href="#work" className={`inline-flex ${primaryButton}`}>
               {hero.primary}
             </a>
-            <a href={site.resume} download className={`inline-flex ${secondaryButton}`}>
+            <a href={site.resume[locale]} download className={`inline-flex ${secondaryButton}`}>
               {hero.secondary}
             </a>
           </div>

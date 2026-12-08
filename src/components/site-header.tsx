@@ -59,7 +59,7 @@ export function SiteHeader({ locale, dict, path, isHome = false, current }: Prop
           </ul>
           <LanguageSwitch locale={locale} path={path} label={dict.a11y.language} />
           <a
-            href={site.resume}
+            href={site.resume[locale]}
             target="_blank"
             rel="noopener"
             className={cx(pillButton, "hidden md:inline-flex")}
@@ -68,7 +68,7 @@ export function SiteHeader({ locale, dict, path, isHome = false, current }: Prop
           </a>
           <MobileMenu
             items={links.map(({ href, label }) => ({ href, label }))}
-            resume={{ href: site.resume, label: dict.nav.resume }}
+            resume={{ href: site.resume[locale], label: dict.nav.resume }}
             labels={{ open: dict.a11y.openMenu, close: dict.a11y.closeMenu }}
           />
         </nav>

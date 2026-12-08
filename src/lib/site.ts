@@ -5,7 +5,11 @@ export const site = {
   email: "mms.medeiros12@gmail.com",
   linkedin: "https://www.linkedin.com/in/matheus-medeiros-da-silva/",
   github: "https://github.com/Matheusmeed",
-  resume: "/Matheus_Medeiros_da_Silva_Resume.pdf",
+  /** Résumé PDF in public/, one per language. */
+  resume: {
+    en: "/Matheus_Medeiros_da_Silva_Resume.pdf",
+    pt: "/Matheus_Medeiros_da_Silva_Curriculo.pdf",
+  },
   year: 2026,
 } as const;
 

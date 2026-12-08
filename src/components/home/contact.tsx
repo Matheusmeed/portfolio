@@ -1,11 +1,12 @@
 import type { Dictionary } from "@/content";
+import type { Locale } from "@/lib/i18n";
 import { site } from "@/lib/site";
 import { pillButton } from "@/lib/styles";
 import { EmailLink } from "../email-link";
 
 const linkClass = "inline-flex min-h-11 items-center wrap-anywhere transition-colors hover:text-accent";
 
-export function Contact({ dict }: { dict: Dictionary }) {
+export function Contact({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const { contact, sections } = dict;
 
   return (
@@ -30,7 +31,7 @@ export function Contact({ dict }: { dict: Dictionary }) {
           </li>
           <li className="text-muted">{contact.location}</li>
           <li>
-            <a href={site.resume} download className={`inline-flex ${pillButton}`}>
+            <a href={site.resume[locale]} download className={`inline-flex ${pillButton}`}>
               {contact.resume}
             </a>
           </li>

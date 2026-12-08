@@ -39,14 +39,14 @@ src/
   content/                  All the text, one file per language
   lib/                      Language helpers, metadata, site details, house geometry
   proxy.ts                  Language routing
-public/                     Résumé PDF
+public/                     Résumé PDFs (English and Portuguese)
 ```
 
 ## Editing the text
 
 All copy lives in `src/content/en.ts` and `src/content/pt.ts`. Both follow the `Dictionary` type in `src/content/types.ts`, so TypeScript points out anything missing in one of the languages. Case study slugs must be the same in both files.
 
-Email, social links and the résumé path are in `src/lib/site.ts`.
+Email, social links and the résumé paths (one PDF per language) are in `src/lib/site.ts`.
 
 ## Case study media
 

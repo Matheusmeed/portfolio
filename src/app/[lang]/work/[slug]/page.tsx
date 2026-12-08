@@ -93,7 +93,7 @@ export default async function CaseStudyPage({ params }: Props) {
           />
         )}
 
-        <ContactStrip dict={dict} />
+        <ContactStrip locale={locale} dict={dict} />
       </main>
       <SiteFooter dict={dict} />
     </>

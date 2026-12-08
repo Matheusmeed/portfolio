@@ -1,4 +1,5 @@
 import type { Dictionary } from "@/content";
+import type { Locale } from "@/lib/i18n";
 import { site } from "@/lib/site";
 import { pillButton } from "@/lib/styles";
 import { EmailLink } from "../email-link";
@@ -6,7 +7,7 @@ import { EmailLink } from "../email-link";
 const linkClass = "inline-flex min-h-11 items-center transition-colors hover:text-accent";
 
 /** Short version of the contact section, used at the end of each case. */
-export function ContactStrip({ dict }: { dict: Dictionary }) {
+export function ContactStrip({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const { contact, sections } = dict;
 
   return (
@@ -33,7 +34,7 @@ export function ContactStrip({ dict }: { dict: Dictionary }) {
               </a>
             </li>
             <li>
-              <a href={site.resume} download className={`inline-flex ${pillButton}`}>
+              <a href={site.resume[locale]} download className={`inline-flex ${pillButton}`}>
                 {contact.resume}
               </a>
             </li>
