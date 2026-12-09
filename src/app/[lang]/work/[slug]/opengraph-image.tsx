@@ -1,4 +1,4 @@
-import { caseSlugs, dictionaries } from "@/content";
+import { caseSlugs, dictionaries, type Media } from "@/content";
 import { defaultLocale, isLocale, locales } from "@/lib/i18n";
 import { ogSize, renderOgImage } from "@/lib/og";
 import { site } from "@/lib/site";
@@ -24,5 +24,13 @@ export default async function Image({
     eyebrow: `Case ${item.number} · ${item.client}`,
     title: item.title,
     footer: `${site.name} · ${site.jobTitle}`,
+    image: ogScreenshot(item.media),
   });
+}
+
+/** The case's own screenshot: the image itself, or the video's poster. */
+function ogScreenshot(media: Media) {
+  if (media.type === "image") return { src: media.src, width: media.width, height: media.height };
+  if (media.type === "video" && media.poster) return { src: media.poster, width: 16, height: 9 };
+  return undefined;
 }
