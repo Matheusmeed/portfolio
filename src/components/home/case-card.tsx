@@ -56,9 +56,8 @@ export function CaseCard({ item, href, cta }: Props) {
 }
 
 /**
- * The case screenshot as an app window: framed, anchored to the top left and
- * bleeding off the right and bottom edges, so the column has no empty bands.
- * Assumes a landscape screenshot.
+ * The case screenshot as an app window: framed, shown whole and centered on
+ * the grid backdrop. Assumes a landscape screenshot.
  */
 function CardMedia({ media }: { media: Media }) {
   const still = caseStill(media);
@@ -73,10 +72,9 @@ function CardMedia({ media }: { media: Media }) {
         alt={still.alt}
         width={still.width}
         height={still.height}
-        // Side by side, the window is as tall as the card, so it renders wider than its column.
-        sizes="(min-width: 1000px) 1100px, 100vw"
+        sizes="(min-width: 1000px) 600px, 100vw"
         quality={90}
-        className="absolute top-(--inset) left-(--inset) h-full w-auto max-w-none rounded-xl border border-control shadow-[0_30px_80px_-20px_rgb(0_0_0/0.7)]"
+        className="absolute top-1/2 left-(--inset) h-auto w-[calc(100%-2*var(--inset))] -translate-y-1/2 rounded-xl border border-control shadow-[0_30px_80px_-20px_rgb(0_0_0/0.7)]"
       />
     </div>
   );
