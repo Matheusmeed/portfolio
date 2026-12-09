@@ -51,26 +51,26 @@ export const en: Dictionary = {
       client: "Elephant Skin",
       title: "764 homes in 360°, without the wait",
       summary:
-        "An interactive presentation for a residential community with 764 homes. Buyers explore the masterplan, open any home in a 360° spin made of 150 frames, and compare homes side by side.",
+        "An interactive presentation for a residential community with 764 homes, each with a 360° spin of 150 frames. That’s over 40 GB of images, and every spin had to feel instant.",
       stats: [
         { value: "114,600", label: "images in a single experience" },
         { value: "up to 40%", label: "shorter load times" },
         { value: "up to 30%", label: "higher engagement" },
       ],
-      tags: ["Web Workers", "SVG", "Performance"],
+      tags: ["Performance", "Web Workers", "Preloading"],
       intro:
-        "An interactive presentation for a residential community with 764 homes. Buyers explore the masterplan, open any home in a 360° spin made of 150 frames, and compare homes side by side. That’s 114,600 images in a single experience.",
+        "An interactive presentation for a residential community with 764 homes. Buyers explore the masterplan and open any home in a 360° spin made of 150 frames. That’s 114,600 images in a single experience.",
       facts: [
         { label: "Role", value: "Frontend Engineer" },
         { label: "Company", value: "Elephant Skin" },
-        { label: "Focus", value: "Performance · SVG · Web Workers" },
+        { label: "Focus", value: "Performance · Web Workers · Preloading" },
       ],
       media: {
         type: "image",
         src: "/work/360-homes.jpg",
         alt: "Interactive masterplan in BEES: a residential community with each phase and its number of units",
         width: 1920,
-        height: 1200,
+        height: 855,
       },
       challenge: [
         "A single spin is 55–60 MB even in WebP, so the whole community adds up to over 40 GB of images. Comparing two homes means loading two spins at once.",
@@ -79,7 +79,7 @@ export const en: Dictionary = {
       steps: [
         {
           title: "Interactive masterplan",
-          body: "I made all 764 homes clickable with an SVG layer over the masterplan. Clicking a home opens its 360° spin, and a comparison mode puts different homes side by side.",
+          body: "I made all 764 homes clickable with an SVG layer over the masterplan, so any click could open a 55–60 MB spin.",
         },
         {
           title: "Priority loading",
@@ -108,16 +108,16 @@ export const en: Dictionary = {
         "A 360° view of the development where every apartment is its own clickable shape, colored by availability, from the façade down to the floor plan. Buyers can also compare different units side by side: price, floor plans and virtual tour.",
       stats: [
         { value: "10", label: "developments using it" },
-        { value: "1 in 4", label: "frames loaded before the first spin" },
+        { value: "1 click", label: "from the whole building to a single apartment" },
       ],
-      tags: ["SVG", "Web Workers", "Interaction"],
+      tags: ["SVG", "Interaction", "Filters"],
       intro:
         "A 360° view of the development where every apartment is its own clickable shape, colored by availability and filtered by price, size and bedrooms, from the façade down to the floor plan. Buyers can also compare different units side by side: price, floor plans and virtual tour. It runs on 10 developments on the BEES platform.",
       facts: [
         { label: "Role", value: "Frontend Engineer" },
         { label: "Company", value: "Elephant Skin" },
         { label: "Platform", value: "BEES" },
-        { label: "Focus", value: "SVG · Web Workers · Interaction" },
+        { label: "Focus", value: "SVG · Interaction · Filters" },
       ],
       media: {
         type: "video",
@@ -127,7 +127,7 @@ export const en: Dictionary = {
       },
       challenge: [
         "Buyers see the building as one photorealistic render, but they buy a single unit. Every apartment had to be identifiable from any angle of the spin.",
-        "The spin had to start before all its frames arrived, and the view had to go deeper, into towers, clusters of lots and panoramas, without turning into a maze.",
+        "The view also had to go deeper, into towers, clusters of lots and panoramas, without turning into a maze.",
       ],
       steps: [
         {
@@ -158,7 +158,7 @@ export const en: Dictionary = {
       results: {
         metrics: [{ prefix: "Used by", value: "10", label: "developments on BEES" }],
         summary:
-          "Buyers go from the whole building to a single apartment in one click, compare different units side by side, see what is still available at a glance, and start spinning before the last frames arrive.",
+          "Buyers go from the whole building to a single apartment in one click, compare different units side by side and see what is still available at a glance.",
       },
     },
     {

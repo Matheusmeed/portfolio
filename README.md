@@ -1,6 +1,6 @@
 # Portfolio
 
-My personal site: two case studies from my work at Elephant Skin, my experience and skills, and how to reach me, in English and Brazilian Portuguese. The hero has an interactive 360° wireframe, a nod to the 150-frame spins I build for real estate presentations.
+My personal site: three case studies from my work at Elephant Skin, my experience and skills, and how to reach me, in English and Brazilian Portuguese. The hero has an interactive 360° wireframe, a nod to the 150-frame spins I build for real estate presentations.
 
 Built with Next.js 16 (App Router), React 19, TypeScript and Tailwind CSS 4. Every page is generated at build time.
 
@@ -39,7 +39,7 @@ src/
   content/                  All the text, one file per language
   lib/                      Language helpers, metadata, site details, house geometry
   proxy.ts                  Language routing
-public/                     Résumé PDFs (English and Portuguese)
+public/                     Résumé PDFs (English and Portuguese) and case media (work/)
 ```
 
 ## Editing the text
@@ -50,18 +50,9 @@ Email, social links and the résumé paths (one PDF per language) are in `src/li
 
 ## Case study media
 
-The case studies show placeholders for now. Put the files in `public/work/` and replace the `media` field of each case in both content files:
+Media files live in `public/work/`. Each case's `media` field, in both content files, is an image, a video or a placeholder:
 
 ```ts
-media: {
-  type: "video",
-  src: "/work/360-homes.mp4",
-  poster: "/work/360-homes.jpg",
-  label: "Masterplan, 360° spin and comparison",
-},
-
-// or
-
 media: {
   type: "image",
   src: "/work/proposals.png",
@@ -69,7 +60,22 @@ media: {
   width: 2560,
   height: 1440,
 },
+
+// or
+
+media: {
+  type: "video",
+  src: "/work/360-units.mp4",
+  poster: "/work/360-units.jpg",
+  label: "360° view: units colored by availability, filters and a floor plan",
+},
+
+// or, until the files are ready
+
+media: { type: "placeholder", label: "Screenshots coming soon" },
 ```
+
+A video's poster must be 16:9: the video frame and the link preview image both assume that ratio. The video only loads when the visitor presses play.
 
 ## Languages
 

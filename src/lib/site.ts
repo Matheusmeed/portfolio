@@ -10,7 +10,8 @@ export const site = {
     en: "/Matheus_Medeiros_da_Silva_Resume.pdf",
     pt: "/Matheus_Medeiros_da_Silva_Curriculo.pdf",
   },
-  year: 2026,
+  /** Year of the build: pages are static, so it moves forward with each deploy. */
+  year: new Date().getFullYear(),
 } as const;
 
 function resolveSiteUrl() {

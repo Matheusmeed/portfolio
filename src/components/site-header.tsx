@@ -16,9 +16,18 @@ type Props = {
   isHome?: boolean;
   /** Highlights the section the current page belongs to. */
   current?: "work";
+  /** The page has its own #contact section (home and case pages); otherwise Contact goes to the home page. */
+  hasContact?: boolean;
 };
 
-export function SiteHeader({ locale, dict, path, isHome = false, current }: Props) {
+export function SiteHeader({
+  locale,
+  dict,
+  path,
+  isHome = false,
+  current,
+  hasContact = true,
+}: Props) {
   const home = localizePath(locale, "/");
   const section = (id: string) => (isHome ? `#${id}` : `${home}#${id}`);
 
@@ -26,7 +35,7 @@ export function SiteHeader({ locale, dict, path, isHome = false, current }: Prop
     { href: section("work"), label: dict.nav.work, active: current === "work" },
     { href: section("experience"), label: dict.nav.experience, active: false },
     { href: section("about"), label: dict.nav.about, active: false },
-    { href: "#contact", label: dict.nav.contact, active: false },
+    { href: hasContact ? "#contact" : `${home}#contact`, label: dict.nav.contact, active: false },
   ];
 
   return (

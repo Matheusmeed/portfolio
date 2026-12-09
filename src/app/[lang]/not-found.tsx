@@ -12,7 +12,7 @@ export default async function NotFound() {
 
   return (
     <>
-      <SiteHeader locale={locale} dict={dict} path="/" />
+      <SiteHeader locale={locale} dict={dict} path="/" hasContact={false} />
       <main id="main">
         <section aria-labelledby="not-found-title" className="border-b border-divider bg-ink bg-blueprint">
           <div className="site-container flex flex-col items-start gap-6 py-[clamp(5rem,10vw,9rem)]">

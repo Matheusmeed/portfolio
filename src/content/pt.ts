@@ -51,26 +51,26 @@ export const pt: Dictionary = {
       client: "Elephant Skin",
       title: "764 casas em 360°, sem espera",
       summary:
-        "Uma apresentação interativa de um condomínio com 764 casas. O comprador explora o masterplan, abre o giro 360° de qualquer casa, com 150 frames cada, e compara casas lado a lado.",
+        "Uma apresentação interativa de um condomínio com 764 casas, cada uma com um giro 360° de 150 frames. São mais de 40 GB de imagens, e cada giro precisava parecer instantâneo.",
       stats: [
         { value: "114.600", label: "imagens em uma única experiência" },
         { value: "até 40%", label: "menos tempo de carregamento" },
         { value: "até 30%", label: "mais engajamento" },
       ],
-      tags: ["Web Workers", "SVG", "Performance"],
+      tags: ["Performance", "Web Workers", "Pré-carregamento"],
       intro:
-        "Uma apresentação interativa de um condomínio com 764 casas. O comprador explora o masterplan, abre o giro 360° de qualquer casa, com 150 frames cada, e compara casas lado a lado. São 114.600 imagens em uma única experiência.",
+        "Uma apresentação interativa de um condomínio com 764 casas. O comprador explora o masterplan e abre o giro 360° de qualquer casa, com 150 frames cada. São 114.600 imagens em uma única experiência.",
       facts: [
         { label: "Cargo", value: "Frontend Engineer" },
         { label: "Empresa", value: "Elephant Skin" },
-        { label: "Foco", value: "Performance · SVG · Web Workers" },
+        { label: "Foco", value: "Performance · Web Workers · Pré-carregamento" },
       ],
       media: {
         type: "image",
         src: "/work/360-homes.jpg",
         alt: "Masterplan interativo no BEES: um condomínio residencial com cada etapa e o número de unidades",
         width: 1920,
-        height: 1200,
+        height: 855,
       },
       challenge: [
         "Um único giro pesa entre 55 e 60 MB, mesmo em WebP, o que soma mais de 40 GB de imagens no condomínio inteiro. Comparar duas casas significa carregar dois giros ao mesmo tempo.",
@@ -79,7 +79,7 @@ export const pt: Dictionary = {
       steps: [
         {
           title: "Masterplan interativo",
-          body: "Deixei as 764 casas do masterplan clicáveis com uma camada em SVG. Clicar em uma casa abre o giro 360° dela, e um modo de comparação coloca casas diferentes lado a lado.",
+          body: "Deixei as 764 casas do masterplan clicáveis com uma camada em SVG, então qualquer clique podia abrir um giro de 55 a 60 MB.",
         },
         {
           title: "Carregamento por prioridade",
@@ -108,16 +108,16 @@ export const pt: Dictionary = {
         "Uma visão 360° do empreendimento em que cada apartamento é uma forma clicável, colorida pela disponibilidade, da fachada até a planta. O comprador também pode comparar unidades diferentes lado a lado: preço, plantas e tour virtual.",
       stats: [
         { value: "10", label: "empreendimentos já utilizam" },
-        { value: "1 a cada 4", label: "frames carregados antes do primeiro giro" },
+        { value: "1 clique", label: "do prédio inteiro a um único apartamento" },
       ],
-      tags: ["SVG", "Web Workers", "Interação"],
+      tags: ["SVG", "Interação", "Filtros"],
       intro:
         "Uma visão 360° do empreendimento em que cada apartamento é uma forma clicável, colorida pela disponibilidade e filtrada por preço, área e quartos, da fachada até a planta. O comprador também pode comparar unidades diferentes lado a lado: preço, plantas e tour virtual. Ela roda em 10 empreendimentos da plataforma BEES.",
       facts: [
         { label: "Cargo", value: "Frontend Engineer" },
         { label: "Empresa", value: "Elephant Skin" },
         { label: "Plataforma", value: "BEES" },
-        { label: "Foco", value: "SVG · Web Workers · Interação" },
+        { label: "Foco", value: "SVG · Interação · Filtros" },
       ],
       media: {
         type: "video",
@@ -127,7 +127,7 @@ export const pt: Dictionary = {
       },
       challenge: [
         "O comprador vê o prédio como um único render fotorrealista, mas compra uma unidade. Cada apartamento precisava ser identificável em qualquer ângulo do giro.",
-        "O giro tinha que começar antes de todos os frames chegarem, e a visão precisava ir mais fundo, em torres, quadras de lotes e panoramas, sem virar um labirinto.",
+        "A visão também precisava ir mais fundo, em torres, quadras de lotes e panoramas, sem virar um labirinto.",
       ],
       steps: [
         {
@@ -158,7 +158,7 @@ export const pt: Dictionary = {
       results: {
         metrics: [{ prefix: "Utilizado em", value: "10", label: "empreendimentos do BEES" }],
         summary:
-          "O comprador vai do prédio inteiro a um único apartamento com um clique, compara unidades diferentes lado a lado, vê de relance o que ainda está disponível e começa a girar antes de os últimos frames chegarem.",
+          "O comprador vai do prédio inteiro a um único apartamento com um clique, compara unidades diferentes lado a lado e vê de relance o que ainda está disponível.",
       },
     },
     {
