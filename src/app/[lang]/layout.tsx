@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
 import { dictionaries } from "@/content";
 import { htmlLang, locales } from "@/lib/i18n";
@@ -45,6 +46,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
           {a11y.skip}
         </a>
         {children}
+        <Analytics />
       </body>
     </html>
   );
