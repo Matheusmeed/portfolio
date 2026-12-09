@@ -11,12 +11,13 @@ type Props = {
 
 export function CaseCard({ item, href, cta }: Props) {
   return (
-    <article className="grid grid-fit-480 overflow-hidden rounded-[20px] border border-edge bg-surface">
+    <article className="@container grid grid-fit-480 overflow-hidden rounded-[20px] border border-edge bg-surface">
       <MediaFrame
         media={item.media}
         sizes="(min-width: 1100px) 568px, 100vw"
         fit="contain"
-        className="min-h-[clamp(15rem,26vw,23.75rem)]"
+        natural
+        className="@min-[60rem]:aspect-auto @min-[60rem]:min-h-[clamp(15rem,26vw,23.75rem)]"
       />
       <div className="flex flex-col gap-5.5 p-[clamp(1.5rem,2.8vw,2.5rem)]">
         <p className="eyebrow tracking-[0.06em]">

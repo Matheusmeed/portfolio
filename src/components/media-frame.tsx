@@ -1,4 +1,5 @@
 import Image from "next/image";
+import type { CSSProperties } from "react";
 import type { Media } from "@/content";
 import { cx } from "@/lib/cx";
 
@@ -17,8 +18,8 @@ export function MediaFrame({ media, sizes, className, fit = "cover", natural = f
   if (media.type === "image") {
     return (
       <div
-        className={cx("relative overflow-hidden bg-sunken", className)}
-        style={natural ? { aspectRatio: `${media.width} / ${media.height}` } : undefined}
+        className={cx("relative overflow-hidden bg-sunken", natural && "aspect-(--media-ratio)", className)}
+        style={natural ? ({ "--media-ratio": `${media.width} / ${media.height}` } as CSSProperties) : undefined}
       >
         <Image
           src={media.src}
@@ -36,7 +37,7 @@ export function MediaFrame({ media, sizes, className, fit = "cover", natural = f
     // In a card the poster stands in for the video, shown whole, like an image.
     if (fit === "contain" && media.poster) {
       return (
-        <div className={cx("relative overflow-hidden bg-sunken", className)}>
+        <div className={cx("relative overflow-hidden bg-sunken", natural && "aspect-video", className)}>
           <Image
             src={media.poster}
             alt={media.label}
@@ -58,7 +59,7 @@ export function MediaFrame({ media, sizes, className, fit = "cover", natural = f
           controls
           muted
           playsInline
-          preload="metadata"
+          preload="none"
           className="absolute inset-0 size-full object-cover"
         />
       </div>
