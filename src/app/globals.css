@@ -110,6 +110,20 @@
   );
 }
 
+/* Backdrop for the case screenshots on the home cards: a finer blueprint grid with a soft accent glow. */
+@utility bg-stage {
+  background-color: var(--color-sunken);
+  background-image:
+    radial-gradient(
+      90% 70% at 85% 100%,
+      color-mix(in oklab, var(--color-accent) 16%, transparent),
+      transparent 65%
+    ),
+    linear-gradient(var(--color-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-grid) 1px, transparent 1px);
+  background-size: auto, 32px 32px, 32px 32px;
+}
+
 /* Responsive grid that fits as many columns of at least N px as there is room for. */
 @utility grid-fit-* {
   grid-template-columns: repeat(auto-fit, minmax(min(calc(--value(integer) * 1px), 100%), 1fr));
